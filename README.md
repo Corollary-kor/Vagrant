@@ -1,0 +1,2 @@
+# Vagrant
+vargrant
